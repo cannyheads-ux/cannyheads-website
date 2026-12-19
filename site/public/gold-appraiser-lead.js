@@ -16,11 +16,12 @@
       <div class="gjm-lead-shell">
         <div class="gjm-lead-copy">
           <span class="gjm-lead-kicker">PrimeGold Academy · Thanjavur</span>
-          <h2>Become a Gold Appraiser in 7 days</h2>
-          <p class="gjm-lead-tamil" lang="ta">7 நாளில் தங்க மதிப்பீட்டாளர் ஆகுங்கள் – அடுத்த Batch-ல் இடம் பெறுங்கள்.</p>
+          <h2>Gold Appraiser online class</h2>
+          <p class="gjm-lead-sub"><strong>Join from anywhere in Tamil Nadu: 6 days online + 1 day practical</strong></p>
+          <p class="gjm-lead-tamil" lang="ta">தமிழ்நாட்டில் எங்கிருந்தும் சேரலாம் – 6 நாள் ஆன்லைன் வகுப்பு + 1 நாள் நேரடி செய்முறை.</p>
           <ul class="gjm-lead-chips">
-            <li>6 days theory at our Thanjavur centre, or online</li>
-            <li>1 day practical in Thanjavur or your district</li>
+            <li>6 days online from home, or at our Thanjavur centre</li>
+            <li>1 day practical at Thanjavur, or at your district HQ when 10 students join</li>
             <li>Certificate on completion</li>
             <li>Special offer ₹5,000 + GST</li>
             <li>Placement support through GetJobMe</li>
